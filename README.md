@@ -8,7 +8,7 @@ Swan is a late-18th-century sloop of war for Sailwind, with two or three masts, 
 
 - **Size:** a 21-tonne ship that rides 0.6 m high when empty and settles to her design waterline with a usual cargo.
 - **Install:** a BepInEx plugin. Unzip it into `BepInEx\plugins`.
-- **By:** Regnion, made with Claude (Anthropic). Guns by Dixiecapt. Works with Dangerous Waters.
+- **By:** Original model by Denis Rakaric (no original assets included in mod, only derivative). This mod, Regnion, made with Claude (Anthropic AI). Guns by Dixiecapt.
 
 ## Buying her
 
