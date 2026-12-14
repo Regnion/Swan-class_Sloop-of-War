@@ -12,7 +12,7 @@ Swan is a late-18th-century sloop of war for Sailwind, with two or three masts, 
 
 ## Buying her
 
-- **Where:** she lies for sale at **Aestra Abbey**, moored taut between two mooring posts off the beach and heading out to sea, with a for-sale sign on her mainmast.
+- **Where:** she lies for sale nearby **Aestra Abbey** (not at the docks), moored taut between two mooring post, with a for-sale sign on her mainmast.
 - **How she's offered:** a new game always offers the same ship: a ketch with the Cargo Hull, Plain Trim, a flush foredeck, a berth deck and the Swan figurehead, her sails furled. The ensign comes fitted; you can take it off in the shipyard.
 - **After you buy her:** she is yours to refit, and a save keeps her build exactly as you left it.
 
